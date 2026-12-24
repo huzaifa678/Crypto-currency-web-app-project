@@ -20,13 +20,13 @@ require (
 require (
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/golang-migrate/migrate/v4 v4.20.1
-	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.35.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/shopspring/decimal v1.6.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
 	google.golang.org/api v0.319.0
-	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2
+	google.golang.org/genproto/googleapis/api v0.0.0-20261214173527-5f09e1c32006
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb
 	gopkg.in/gomail.v2 v2.0.0-20160411212932-81ebce5c23df
 )
